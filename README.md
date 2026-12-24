@@ -14,7 +14,7 @@ Run `python3 -m http.server 8080 --directory dist` and visit http://localhost:80
 The public CV is a revised, privacy-friendly summary, not the original CV. Review facts and credential validity before making this website public. The AI roadmap describes current and planned learning, not completed expertise.
 
 ## Deploy to GitHub Pages
-This repository already contains the static site and the GitHub Actions deployment workflow. When ready to publish, verify GitHub Pages eligibility for your repository and set Settings → Pages → Source to GitHub Actions. Then open Actions → Deploy portfolio to GitHub Pages → Run workflow. The workflow is manually triggered to avoid publishing before you are ready; you can add a push-to-main trigger later. It deploys the static files in `dist/`.
+This repository contains the static site and the GitHub Actions deployment workflow. With Settings → Pages → Source set to GitHub Actions, every push to the main branch automatically deploys the static files in `dist/`. To redeploy manually, open Actions → Deploy portfolio to GitHub Pages → Run workflow.
 
 The default site works without a custom domain. Optionally verify your custom domain, add it under Settings → Pages, and set DNS records using GitHub's instructions. No domain has been purchased.
 
